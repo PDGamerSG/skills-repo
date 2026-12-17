@@ -1,0 +1,63 @@
+READ THIS ON THE FACE CAM
+
+Read at a steady, normal pace, like you are explaining it to a friend.
+When you see (pause), stop for half a second, then go on. Keep pauses short.
+Lines in [square brackets] are section names. Do not read them.
+Say "<HARD WORD>" as "<how to say it>".
+If you make a mistake, pause, and say the whole sentence again. Tell me and I will cut it.
+Clap once on camera before you start, if the audio is recorded separately.
+It takes about <M> minutes <S> seconds. The finished video must stay under <LIMIT>.
+
+------------------------------------------------------------
+
+[hook]
+<One stakes fact with a number: what goes wrong today, and what it costs.>
+<Second line: how it goes wrong quietly, or who gets hurt.>
+
+(pause)
+
+[meet]
+This is <Product>.
+<One sentence: what it does, for whom, in plain words.>
+
+(pause)
+
+[example]
+Take <one real case from the demo data>. <The question>? <The answer>.
+<The one fact that proves it, with the exact numbers on screen.>
+
+(pause)
+
+[how]
+<How it decides, in two sentences. Name what the model does and what code does.>
+
+(pause)
+
+[feature1]
+<Feature tour: one section per screen. One or two sentences each. Say what the judge sees.>
+
+(pause)
+
+[feature2]
+<...>
+
+(pause)
+
+[try]
+Try it yourself: <the one action a judge takes on the live site>. <What they get back.>
+
+(pause)
+
+[sponsor]
+<The track or sponsor fit: the sponsor's API, agent, MCP tools, or platform, by name.>
+
+(pause)
+
+[proof]
+<Proof numbers: tests, evaluation cases, accuracy, latency, cost. Honest, with the caveat.>
+
+(pause)
+
+[outro]
+<Three-beat creed, e.g. "The model reads. Code decides. A person signs.">
+<Product>. <Tagline.>

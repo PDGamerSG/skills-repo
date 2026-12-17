@@ -1,11 +1,19 @@
 # Skills
 
 Agent skills for building projects, researching ideas, designing interfaces and
-finishing work. Each skill has a readable folder under [`skills/`](skills), with
-its instructions in `SKILL.md` and the resources it needs alongside it.
+finishing work. Browse [general skills](skills) and [personal skills](personal-skills). Each folder contains
+a `SKILL.md` file and supporting resources.
 
 Choose the skills that fit the task. The collection includes skills preserved
 from Windows; their presence does not establish usage or working runtime support.
+
+## Personal skills
+
+| Skill | Say | What it does |
+|---|---|---|
+| [pallabformat](personal-skills/pallabformat/SKILL.md) | “Format my coding DA like DA 6” | Builds a Word and PDF lab report with VS Code screenshots, actual outputs and editable listings. Supply the student registration number for the cover. |
+| [hackathonvideo](personal-skills/hackathonvideo/SKILL.md) | “Plan a two-minute hackathon demo” | Budgets narration, plans scenes and synchronizes face cam and audio. The optional setup script needs a local Remotion starter via `HACKATHON_VIDEO_KIT`. |
+| [hackathonppt](personal-skills/hackathonppt/SKILL.md) | “Build our hackathon pitch deck” | Structures the pitch around judging criteria, generates slides and diagrams, and checks the rendered deck. |
 
 ## Coding
 

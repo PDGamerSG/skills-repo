@@ -1,0 +1,44 @@
+{
+  "identity": {"name": "Pallab Das", "registration": "[Registration Number]", "institution": "VIT", "github_username": "PDGamerSG"},
+  "font": "Open Sans",
+  "source_font_literal": "OpenSans",
+  "page": {
+    "width_inches": 8.5, "height_inches": 11,
+    "left_inches": 0.75, "right_inches": 0.5, "bottom_inches": 0.65,
+    "cover_top_inches": 1.05, "body_top_inches": 0.68,
+    "header_inches": 0.32, "footer_inches": 0.3,
+    "content_width_inches": 7.25, "border_pt": 0.5,
+    "border_distance_from_page_pt": 24
+  },
+  "sizes_pt": {
+    "cover_subject": 39, "cover_assignment": 29, "cover_details": 23,
+    "title": 20, "question": 20, "step": 20, "label": 20,
+    "lead": 18, "body": 14, "small": 13, "table": 13,
+    "caption": 12, "reference": 12, "code": 12
+  },
+  "paragraph": {
+    "line_spacing": 1.08, "after_pt": 5, "heading_before_pt": 5,
+    "cover_line_spacing": 1.5, "bullet_after_pt": 3,
+    "alignment": "left", "first_line_indent_inches": 0
+  },
+  "table": {
+    "style": "Plain Table 1", "two_column_widths_inches": [3.1, 4.15],
+    "border_color": "BFBFBF", "border_pt": 0.5,
+    "band_color": "F2F2F2", "header_fill": "FFFFFF", "header_bold": true,
+    "line_spacing": 1, "before_pt": 2, "after_pt": 2,
+    "cell_side_margin_inches": 0.075,
+    "repeat_header": true, "prevent_row_split": true
+  },
+  "screenshot": {
+    "default_width_inches": 6.9, "max_height_inches": 8.5,
+    "caption_prefix": "Figure", "keep_with_caption": true
+  },
+  "headings": {
+    "source": "Pallab's Agile lab DA 6, DA 7, DA 1.1 and Assessment 8 Dummy one",
+    "question_pattern": "Question {n}:", "case_pattern": "Case Study {n}: {title}",
+    "step_pattern": "Step {n}: {action}",
+    "restart_steps_per_question": true, "automatic_numbering": false,
+    "labels": ["Github Repo:", "Commands used:", "Code:", "Output:", "Stage View:"],
+    "output_underlining": "optional, as seen in DA 7"
+  }
+}

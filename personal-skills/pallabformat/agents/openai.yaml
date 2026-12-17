@@ -1,0 +1,4 @@
+interface:
+  display_name: "pallabformat"
+  short_description: "Open Sans assignments, coding DAs and Agile lab reports"
+  default_prompt: "Use $pallabformat to prepare this assignment in my personal document format."
